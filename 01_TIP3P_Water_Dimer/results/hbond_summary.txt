@@ -1,0 +1,5 @@
+H-bond distance O...H : 1.793 A
+O-O distance          : 2.747 A
+O-H...O angle         : 174.0 deg
+angle between planes  : 90.0 deg
+H-bond energy         : -6.54 kcal/mol (exp. 1.9)
