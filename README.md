@@ -4,16 +4,42 @@
 - 고전 힘장, 분자동역학(MD), 양자화학(DFT), 머신러닝 퍼텐셜까지 주제별로 구성
 - 각 주제: 개념 → 코드 → 결과(그림·값) → 고찰
 
-**사용 도구**  Python, ASE, NWChem, MACE, matplotlib
+---
+
+## 📚 Contents
+
+| # | 주제 | 핵심 내용 | 핵심 결과 | 노트 |
+|:---:|---|---|---|:---:|
+| 01 | TIP3P Water Dimer | TIP3P 물 모형 + BFGS로 물 이합체 평형 구조 계산 | r(O···H) = 1.79 Å, ∠O–H···O = 174°, ΔE = −6.54 kcal/mol | [보기](01_TIP3P_Water_Dimer/README.md) |
 
 ---
 
-## Contents
+## ⚙️ Environment
 
-#### 01. TIP3P Water Dimer : 물 이합체의 수소결합 구조
+| 패키지 | 버전 |
+|---|---|
+| Python | 3.10.22 |
+| ASE | 3.22.1 |
+| NumPy / SciPy | 1.26.4 / 1.13.1 |
+| matplotlib | 3.7.2 |
+| NWChem | 7.3.1 |
+| PyTorch (CPU) / mace-torch | 2.6.0 / 0.3.14 |
 
-✏️ 개념: TIP3P 물 모형 + BFGS 최적화로 물 이합체 평형 구조 계산
+- 실행 환경: Windows 11 + WSL2 (Ubuntu 24.04), conda 환경
+- 각 주제의 코드는 해당 폴더에서 실행 (예: `cd 01_TIP3P_Water_Dimer` → `python code/1_build_dimer.py`)
 
-📊 코드: [코드](01_TIP3P_Water_Dimer/code)
+## 📂 Repository Structure
+```
+computational-chemistry/
+├─ README.md
+├─ LICENSE
+└─ 01_TIP3P_Water_Dimer/
+   ├─ README.md     주제 노트
+   ├─ code/         실행 코드 (1_, 2_, 3_ 순서)
+   ├─ results/      결과 파일 (.traj, 로그, 값 정리)
+   └─ images/       ase gui 화면, 그래프
+```
+- 10MB가 넘는 결과 파일(MD 궤적 등)은 용량 문제로 올리지 않음 → 해당 주제 README에 표시, 코드로 다시 만들 수 있음
 
-🖼️ 결과: r(O···H) = 1.79 Å, ∠O–H···O = 174°, ΔE = −6.54 kcal/mol / [노트 보기](01_TIP3P_Water_Dimer/README.md)
+## 📄 License
+- [MIT License](LICENSE)

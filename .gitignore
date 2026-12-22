@@ -1,3 +1,5 @@
 desktop.ini
 __pycache__/
 *.pyc
+
+# Files larger than 10 MB (e.g. MD trajectories) are listed below by path.

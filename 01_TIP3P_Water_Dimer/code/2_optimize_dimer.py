@@ -1,3 +1,8 @@
+"""
+Optimize the water dimer with TIP3P + BFGS, keeping each molecule rigid.
+Input : results/dimer_initial.traj
+Output: results/BFGS.traj, results/BFGS.log, results/dimer_optimized.traj
+"""
 from ase.io import read
 from ase.constraints import FixBondLengths
 from ase.calculators.tip3p import TIP3P

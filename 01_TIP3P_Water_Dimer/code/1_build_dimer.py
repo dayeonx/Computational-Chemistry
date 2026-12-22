@@ -1,3 +1,7 @@
+"""
+Build a TIP3P water monomer and an initial water dimer geometry.
+Output: results/water_monomer.traj, results/dimer_initial.traj
+"""
 import numpy as np
 from ase import Atoms
 from ase.calculators.tip3p import rOH, angleHOH

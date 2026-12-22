@@ -1,3 +1,8 @@
+"""
+Analyze the hydrogen bond of the optimized dimer and plot the BFGS energy.
+Input : results/BFGS.traj, results/water_monomer.traj
+Output: results/hbond_summary.txt, images/bfgs_energy.png
+"""
 import numpy as np
 import matplotlib
 matplotlib.use('Agg')
