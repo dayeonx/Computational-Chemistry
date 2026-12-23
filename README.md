@@ -11,6 +11,7 @@
 | # | 주제 | 핵심 내용 | 핵심 결과 | 노트 |
 |:---:|---|---|---|:---:|
 | 01 | TIP3P Water Dimer | TIP3P 물 모형 + BFGS로 물 이합체 평형 구조 계산 | r(O···H) = 1.79 Å, ∠O–H···O = 174°, ΔE = −6.54 kcal/mol | [보기](01_TIP3P_Water_Dimer/README.md) |
+| 02 | Ar2 NVE MD | Lennard-Jones 아르곤 이합체 NVE-MD + Velocity Verlet 직접 구현 | 내 VV = ASE VV (차이 3×10⁻¹³ Å), 에너지 오차 ∝ dt², 진동수 28.1 cm⁻¹ | [보기](02_Ar2_NVE_MD/README.md) |
 
 ---
 
@@ -33,11 +34,12 @@
 computational-chemistry/
 ├─ README.md
 ├─ LICENSE
-└─ 01_TIP3P_Water_Dimer/
-   ├─ README.md     주제 노트
-   ├─ code/         실행 코드 (1_, 2_, 3_ 순서)
-   ├─ results/      결과 파일 (.traj, 로그, 값 정리)
-   └─ images/       ase gui 화면, 그래프
+├─ 01_TIP3P_Water_Dimer/
+│  ├─ README.md     주제 노트
+│  ├─ code/         실행 코드 (1_, 2_, 3_ 순서)
+│  ├─ results/      결과 파일 (.traj, 로그, 값 정리)
+│  └─ images/       ase gui 화면, 그래프
+└─ 02_Ar2_NVE_MD/   (같은 구성)
 ```
 - 10MB가 넘는 결과 파일(MD 궤적 등)은 용량 문제로 올리지 않음 → 해당 주제 README에 표시, 코드로 다시 만들 수 있음
 

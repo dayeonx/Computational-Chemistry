@@ -1,0 +1,8 @@
+d0 = 4.0 A : Epot(d0) = -10.567 meV
+  MD threshold : 10.00 - 11.00 meV
+  theory -Epot(d0) : 10.567 meV
+  as temperature (Ekin = kB T) : 122.6 K
+d0 = 6.0 A : Epot(d0) = -1.347 meV
+  MD threshold : 1.20 - 1.40 meV
+  theory -Epot(d0) : 1.347 meV
+  as temperature (Ekin = kB T) : 15.6 K

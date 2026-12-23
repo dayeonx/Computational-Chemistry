@@ -1,0 +1,5 @@
+start: d0 = 8.0 A, v0 = 0.001 A/fs per atom, dt = 1.0 fs, 6000 steps
+closest approach : 3.330 A at 1.90 ps
+final distance   : 12.317 A
+Etot drift       : 4.14e-04 meV
+max |r_mine - r_ASE| : 3.43e-13 A
