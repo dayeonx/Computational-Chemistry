@@ -12,6 +12,7 @@
 |:---:|---|---|---|:---:|
 | 01 | TIP3P Water Dimer | TIP3P 물 모형 + BFGS로 물 이합체 평형 구조 계산 | r(O···H) = 1.79 Å, ∠O–H···O = 174°, ΔE = −6.54 kcal/mol | [보기](01_TIP3P_Water_Dimer/README.md) |
 | 02 | Ar2 NVE MD | Lennard-Jones 아르곤 이합체 NVE-MD + Velocity Verlet 직접 구현 | 내 VV = ASE VV (차이 3×10⁻¹³ Å), 에너지 오차 ∝ dt², 진동수 28.1 cm⁻¹ | [보기](02_Ar2_NVE_MD/README.md) |
+| 03 | Simulated Annealing Water Hexamer | Langevin MD로 800 → 10 K 담금질 + BFGS로 물 6개의 안정한 구조 탐색 | 5번 중 4번 book(수소결합 7), 최저 −1.976 eV (참고값 −2.03 eV), 컷오프에 따라 1등이 바뀜 | [보기](03_Simulated_Annealing_Water_Hexamer/README.md) |
 
 ---
 
@@ -39,7 +40,8 @@ computational-chemistry/
 │  ├─ code/         실행 코드 (1_, 2_, 3_ 순서)
 │  ├─ results/      결과 파일 (.traj, 로그, 값 정리)
 │  └─ images/       ase gui 화면, 그래프
-└─ 02_Ar2_NVE_MD/   (같은 구성)
+├─ 02_Ar2_NVE_MD/   (같은 구성)
+└─ 03_Simulated_Annealing_Water_Hexamer/   (같은 구성)
 ```
 - 10MB가 넘는 결과 파일(MD 궤적 등)은 용량 문제로 올리지 않음 → 해당 주제 README에 표시, 코드로 다시 만들 수 있음
 

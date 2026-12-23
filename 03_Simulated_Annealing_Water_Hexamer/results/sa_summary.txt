@@ -1,0 +1,7 @@
+seed  clusters  E_SA(eV)  E_BFGS rc4.5(eV)  E_BFGS rc12(eV)  H-bonds  isomer
+1     2         -1.5061   -1.5156           -2.0724          5        2 clusters
+2     1         -1.8975   -1.9068           -1.8958          7        book
+3     1         -1.8909   -1.9068           -1.8958          7        book
+4     1         -1.9575   -1.9757           -1.9293          7        book
+5     1         -1.7866   -1.8064           -1.8406          7        book
+lowest: seed 4, E = -1.9757 eV (reference: book, -2.03 eV after BFGS)
