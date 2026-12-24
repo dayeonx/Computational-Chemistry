@@ -1,0 +1,7 @@
+reaction                    basis    dE_elec  dZPE    dThermal  dH(298)  exp_dH        error   (kcal/mol)
+CH4 + Cl2 -> CH3Cl + HCl    cc-pVDZ  -23.10   -0.96   -0.03     -24.09   -23.8 +- 0.4   -0.28
+CH4 + Cl2 -> CH3Cl + HCl    cc-pVTZ  -21.29   -0.96   -0.03     -22.28   -23.8 +- 0.4   +1.53
+CH4 + Cl2 -> CH3Cl + HCl    cc-pVQZ  -21.33   -0.96   -0.03     -22.32   -23.8 +- 0.4   +1.49
+C2H4 + H2 -> C2H6           cc-pVDZ  -40.27   8.39    -1.80     -33.68   -32.6 +- 0.2   -1.08
+C2H4 + H2 -> C2H6           cc-pVTZ  -38.43   8.39    -1.80     -31.84   -32.6 +- 0.2   +0.76
+C2H4 + H2 -> C2H6           cc-pVQZ  -38.17   8.39    -1.80     -31.58   -32.6 +- 0.2   +1.02

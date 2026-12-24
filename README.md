@@ -16,6 +16,7 @@
 | 04 | Water Box TIP3P MD | 물 216개 상자로 NVT → NPT(분자 압력 직접 구현) → 생산 MD, RDF·확산 분석 | 밀도 0.991 g/cm³ (실험 0.997), O–O 첫 봉우리 2.78 Å, 원자째 늘린 압력은 밀도 0.2로 붕괴 | [보기](04_Water_Box_TIP3P_MD/README.md) |
 | 06 | NWChem MO Diagram | B3LYP로 H₂, HF, HCl, HBr, CH₄의 MO 에너지·AO 기여·궤도 모양 계산 | 결합 길이 실험과 0.2~0.7% 차이(cc-pVTZ), HF의 HOMO는 F 2p 비공유쌍, HOMO −11.1 → −9.2 → −8.5 eV (HF → HCl → HBr) | [보기](06_NWChem_MO_Diagram/README.md) |
 | 07 | Vibrational Analysis | B3LYP/cc-pVTZ 수치 미분 헤시안으로 HCl, H₂O, CH₄ 진동수 + 이상 기체 열역학 | 조화 진동수 실험보다 2~4% 높음(×0.965면 ±2%), H(298) − H(0)·S는 실험과 0.5% 안 | [보기](07_Vibrational_Analysis/README.md) |
+| 08 | Reaction Energy DFT | B3LYP로 메테인 염소화·에텐 수소화의 ΔH(298 K): 전자 에너지 + ZPE + 열 보정, 기저 DZ → QZ 수렴 | TZ에서 수렴, 실험과 1.0~1.5 kcal/mol 차이, 수소화는 ΔZPE +8.4 kcal/mol | [보기](08_Reaction_Energy_DFT/README.md) |
 
 ---
 
@@ -47,7 +48,8 @@ computational-chemistry/
 ├─ 03_Simulated_Annealing_Water_Hexamer/   (같은 구성)
 ├─ 04_Water_Box_TIP3P_MD/   (같은 구성)
 ├─ 06_NWChem_MO_Diagram/   (같은 구성)
-└─ 07_Vibrational_Analysis/   (같은 구성)
+├─ 07_Vibrational_Analysis/   (같은 구성)
+└─ 08_Reaction_Energy_DFT/   (같은 구성)
 ```
 - 10MB가 넘는 결과 파일(MD 궤적 등)은 용량 문제로 올리지 않음 → 해당 주제 README에 표시, 코드로 다시 만들 수 있음
 
