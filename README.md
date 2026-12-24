@@ -6,6 +6,17 @@
 
 ---
 
+## ⭐ Main Project: Solvent Effects on the Conformational Structure and Dynamics of 1,2-Difluoroethane
+
+<img src="Main_Project_DFE/analysis/results_compare_200ps/fig_dihedral_hist.png" width="480">
+
+- 머신러닝 퍼텐셜 MACE-OFF23으로 DFE의 진공 MD와 물 속 MD를 같은 조건에서 비교
+- B3LYP 회전 곡선으로 MACE 검증 → 진공 4 × 500 ps, 물 4 × 200 ps MD → 가설 3개 검증
+- 결과: 물에서 gauche 각 73.3° → 66.5°, 전환·회전 약 3배 느려짐, 원인은 물이 높인 회전 장벽(+0.70 kcal/mol)
+- 👉 [프로젝트 보기](Main_Project_DFE/README.md) · [Full Report](Main_Project_DFE/REPORT.md)
+
+---
+
 ## 📚 Contents
 
 | # | 주제 | 핵심 내용 | 핵심 결과 | 노트 |
@@ -53,7 +64,8 @@ computational-chemistry/
 ├─ 06_NWChem_MO_Diagram/   (같은 구성)
 ├─ 07_Vibrational_Analysis/   (같은 구성)
 ├─ 08_Reaction_Energy_DFT/   (같은 구성)
-└─ 09_PES_Scan/   (같은 구성)
+├─ 09_PES_Scan/   (같은 구성)
+└─ Main_Project_DFE/   메인 프로젝트 (README, REPORT, 계산 코드와 결과)
 ```
 - 10MB가 넘는 결과 파일(MD 궤적 등)은 용량 문제로 올리지 않음 → 해당 주제 README에 표시, 코드로 다시 만들 수 있음
 

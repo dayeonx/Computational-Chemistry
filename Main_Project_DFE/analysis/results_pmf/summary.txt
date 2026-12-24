@@ -1,0 +1,31 @@
+이면각 PMF / Boltzmann 일관성 / 동역학 교차 검증 (T = 300 K, kT = 0.596 kcal/mol)
+
+[vacuum] replica 4개, 총 2000 ps
+  P(gauche) = 0.820 ± 0.015
+  PMF 장벽 (|φ|≈122°) = 2.26 ± 0.12 kcal/mol,  anti 우물 (175–180°) = 0.71 ± 0.05
+  전환: g→a 111회, a→g 110회 / gauche에 1.65 ns, anti에 0.35 ns
+  k(g→a) = 67.4 /ns, k(a→g) = 310.9 /ns
+  동역학으로 구한 P(gauche) = 1/(1+K) = 0.822  (K = 0.217 ± 0.029)
+
+[water] replica 4개, 총 800 ps
+  P(gauche) = 0.879 ± 0.036
+  PMF 장벽 (|φ|≈128°) = 2.96 ± 0.18 kcal/mol,  anti 우물 (175–180°) = 0.90 ± 0.19
+  전환: g→a 14회, a→g 15회 / gauche에 0.70 ns, anti에 0.10 ns
+  k(g→a) = 19.9 /ns, k(a→g) = 157.1 /ns
+  동역학으로 구한 P(gauche) = 1/(1+K) = 0.888  (K = 0.127 ± 0.047)
+
+[Boltzmann 일관성] 진공 MD vs 회전 곡선 exp(−E/kT)
+  MACE  회전 곡선 Boltzmann: P(gauche) = 0.785  (MD 0.820),  PMF와 곡선 차 RMSE = 0.08 kcal/mol
+  B3LYP 회전 곡선 Boltzmann: P(gauche) = 0.766  (MD 0.820),  PMF와 곡선 차 RMSE = 0.16 kcal/mol
+  (회전 곡선은 위치에너지만, MD PMF는 진동 엔트로피까지 포함한 자유에너지라 완전히 같을 필요는 없다)
+
+[물 − 진공] ΔW(φ) = W물 − W진공 (gauche 최소 = 0 기준)
+  anti 우물 ΔW = +0.18 ± 0.19 kcal/mol  (+ 이면 물이 anti를 상대적으로 불안정하게 = gauche 선호 강화)
+  |φ| 37.5° (cis 쪽) ΔW = -0.91 ± 0.11 kcal/mol  (− 이면 물이 작은 이면각을 안정화)
+  장벽 높이 변화와 전환 속도 감소 (방향별)
+    g→a: 장벽 2.26 → 2.96 (Δ +0.70 ± 0.21) kcal/mol, 예상 감소 3.2배 / 실제 3.4배
+    a→g: 장벽 1.54 → 2.06 (Δ +0.52 ± 0.29) kcal/mol, 예상 감소 2.4배 / 실제 2.0배
+
+[동역학 교차 검증] 개체수에서 구한 P(gauche) vs 전환 속도(세부 균형)에서 구한 P(gauche)
+  vacuum 개체수 0.820  /  동역학 0.822
+  water  개체수 0.879  /  동역학 0.888

@@ -1,0 +1,21 @@
+MACE-OFF23 small vs B3LYP/cc-pVDZ 회전 곡선 비교 (단위 kcal/mol, 괄호 안 kJ/mol)
+
+                                       B3LYP     MACE (a) SP  MACE (b) relaxed
+ΔE(anti−gauche)                  0.483 (  2.02)     0.594 (  2.49)     0.570 (  2.38)
+장벽 gauche→120°                   2.745 ( 11.49)     2.235 (  9.35)     2.150 (  9.00)
+장벽 gauche→cis(0°)                7.531 ( 31.51)     6.000 ( 25.11)     5.929 ( 24.81)
+
+RMSE 전체 121점        (a) 0.601   (b) 0.645 kcal/mol
+RMSE 20 kJ/mol 이하 101점 (a) 0.312   (b) 0.356 kcal/mol
+최대 오차              (a) 1.531   (b) 1.602 kcal/mol
+relaxed scan 수렴 안 된 각도: 없음
+
+자유 최적화 최소점 구조 (B3LYP는 scan의 72°/180° 점, MACE는 거기서 자유 최적화)
+                 φ(°)   r(C–C)   r(C–F)     ∠FCC
+B3LYP gauche   72.000    1.507    1.390  110.773
+MACE gauche    70.975    1.500    1.389  110.612
+B3LYP anti    180.000    1.518    1.392  108.400
+MACE anti    -179.998    1.511    1.389  108.048
+MACE 자유 최적화 ΔE(anti−gauche) = 0.572 kcal/mol (2.39 kJ/mol)
+
+판정: RMSE(20 kJ/mol 이하, relaxed) < 0.5 kcal/mol → 통과, ΔE(anti−gauche) 차이 < 0.3 kcal/mol → 통과

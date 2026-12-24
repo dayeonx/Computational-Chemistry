@@ -1,0 +1,13 @@
+H1  (slide 4)  ΔG = G_anti − G_gauche = −kT ln(P_anti / P_gauche), kT at 300 K
+  vacuum  P(gauche) = 0.820 ± 0.015   ΔG = 0.903 ± 0.062 kcal/mol
+  water   P(gauche) = 0.879 ± 0.036   ΔG = 1.182 ± 0.203 kcal/mol
+  ΔΔG (water − vacuum) = +0.28 ± 0.21 kcal/mol  (1.3 σ)
+  (summary_sets.csv also lists the mean of per-replica ΔG (water 1.36); it is larger because one water replica,
+   anti_seed4 with P(gauche) = 0.983, gives ΔG = 2.41. The value above uses the mean P(gauche) instead.)
+
+H3  (slide 7)  gauche <-> anti transitions per ns, mean ± SEM over 4 replicas
+  vacuum friction 0.002 fs^-1:  118.5 ± 21.7   (replicas: 148 92 72 162)
+  vacuum friction 0.01  fs^-1:  110.5 ±  4.1   (replicas: 100 120 110 112)
+  vacuum friction 0.05  fs^-1:   46.0 ±  4.1   (replicas: 38 52 54 40)
+  water  friction 0.01  fs^-1:   37.5 ±  6.0   (replicas: 30 25 50 45)
+  same friction 0.01: vacuum / water = 2.9x

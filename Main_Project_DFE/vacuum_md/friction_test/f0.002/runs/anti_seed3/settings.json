@@ -1,0 +1,17 @@
+{
+  "start": "anti",
+  "seed": 3,
+  "T": 300.0,
+  "dt": 1.0,
+  "friction": 0.002,
+  "equil_ps": 20.0,
+  "prod_ps": 500.0,
+  "save_fs": 10.0,
+  "vacf_ps": 0.0,
+  "model": "small",
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 2,
+  "startdir": "../..",
+  "resume": false
+}

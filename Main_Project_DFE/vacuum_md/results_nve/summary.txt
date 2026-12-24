@@ -1,0 +1,8 @@
+NVE 에너지 보존 (진공 생산 MD 뒤 20 ps, 단위 meV)
+
+anti_seed3     dt 1.0 fs float32  drift +0.039 meV/ps, Etot 흔들림 std 3.12, Ekin std 50.1, <T> 304 K
+anti_seed4     dt 1.0 fs float32  drift -0.027 meV/ps, Etot 흔들림 std 5.70, Ekin std 82.5, <T> 439 K
+gauche_seed1   dt 1.0 fs float32  drift -0.030 meV/ps, Etot 흔들림 std 3.41, Ekin std 62.3, <T> 356 K
+gauche_seed2   dt 1.0 fs float32  drift -0.009 meV/ps, Etot 흔들림 std 2.33, Ekin std 39.3, <T> 243 K
+
+drift 절댓값 최대 0.039 meV/ps
