@@ -1,0 +1,12 @@
+molecule  mode                      calc_cm-1  scaled_cm-1  exp_cm-1  error_%  scaled_error_%
+HCl       H-Cl stretch x1           2945.0     2841.9       2886      2.04     -1.53
+HCl       without projection (ASE): translation/rotation up to 0.0 cm-1, vibrations shift by at most 0.0 cm-1
+H2O       bend x1                   1638.7     1581.4       1595      2.74     -0.85
+H2O       symmetric stretch x1      3804.2     3671.0       3657      4.02     0.38
+H2O       asymmetric stretch x1     3906.0     3769.3       3756      3.99     0.35
+H2O       without projection (ASE): translation/rotation up to 56.0 cm-1, vibrations shift by at most 0.0 cm-1
+CH4       bend (t2) x3              1341.0     1294.1       1306      2.68     -0.91
+CH4       bend (e) x2               1558.8     1504.2       1534      1.61     -1.94
+CH4       symmetric stretch (a1) x1 3028.1     2922.2       2917      3.81     0.18
+CH4       asymmetric stretch (t2) x3 3129.6     3020.0       3019      3.66     0.03
+CH4       without projection (ASE): translation/rotation up to 26.3 cm-1, vibrations shift by at most 0.0 cm-1

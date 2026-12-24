@@ -1,0 +1,3 @@
+HCl  r(H-Cl) = 1.2834 A, E = -12540.187810 eV, max force = 0.0001 eV/A
+H2O  r(O-H) = 0.9611 A, H-O-H = 104.55 deg, E = -2080.616826 eV, max force = 0.0010 eV/A
+CH4  r(C-H) = 1.0882 A, H-C-H = 109.47 deg, E = -1103.117757 eV, max force = 0.0001 eV/A
