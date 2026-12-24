@@ -1,0 +1,15 @@
+HCl B3LYP/cc-pVTZ, bond 1.2833 A, HOMO = MO 9, LUMO = MO 10
+MO   occ  energy_eV   main AO contributions (share of squared printed coefficients)
+1    2.0  -2763.942   Cl s 100%
+2    2.0  -257.862    Cl s 100%
+3    2.0  -196.994    Cl pz 100%
+4    2.0  -196.755    Cl px 53%, Cl py 47%
+5    2.0  -196.755    Cl py 53%, Cl px 47%
+6    2.0  -23.085     Cl s 95%
+7    2.0  -12.940     Cl pz 48%, Cl s 29%, H s 23%
+8    2.0  -9.152      Cl px 53%, Cl py 47%
+9    2.0  -9.152      Cl py 53%, Cl px 47% HOMO
+10   0.0  -0.138      H s 47%, Cl s 37%, Cl pz 15% LUMO
+11   0.0  4.584       H s 56%, Cl s 29%
+12   0.0  6.791       Cl s 73%
+13   0.0  8.079       Cl px 49%, Cl py 43%

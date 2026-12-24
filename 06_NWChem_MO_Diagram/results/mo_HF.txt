@@ -1,0 +1,11 @@
+HF B3LYP/cc-pVTZ, bond 0.9220 A, HOMO = MO 5, LUMO = MO 6
+MO   occ  energy_eV   main AO contributions (share of squared printed coefficients)
+1    2.0  -671.261    F s 100%
+2    2.0  -32.544     F s 95%
+3    2.0  -14.850     F pz 60%, F s 22%, H s 17%
+4    2.0  -11.145     F py 53%, F px 47%
+5    2.0  -11.145     F px 53%, F py 47% HOMO
+6    0.0  0.449       H s 62%, F s 31% LUMO
+7    0.0  9.666       H s 94%
+8    0.0  16.259      H s 44%, F pz 35%, H pz 12%
+9    0.0  17.069      F py 37%, F px 33%, H py 13%, H px 12%

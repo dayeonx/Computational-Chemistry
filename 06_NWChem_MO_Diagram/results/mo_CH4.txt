@@ -1,0 +1,11 @@
+CH4 B3LYP/cc-pVDZ, C-H 1.0994 A, H-C-H 109.47 deg, HOMO = MO 5, LUMO = MO 6
+MO   occ  energy_eV   main AO contributions (share of squared printed coefficients)
+1    2.0  -276.903    C s 100%
+2    2.0  -18.793     C s 61%, H s 39%
+3    2.0  -10.572     H s 51%, C px 48%
+4    2.0  -10.572     H s 51%, C py 48%
+5    2.0  -10.572     H s 51%, C pz 49% HOMO
+6    0.0  1.946       C s 67%, H s 33% LUMO
+7    0.0  3.892       H s 76%, C px 22%
+8    0.0  3.892       H s 76%, C py 22%
+9    0.0  3.892       H s 76%, C pz 24%

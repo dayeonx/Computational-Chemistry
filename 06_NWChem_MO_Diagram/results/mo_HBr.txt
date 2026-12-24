@@ -1,0 +1,24 @@
+HBr B3LYP/cc-pVTZ, bond 1.4248 A, HOMO = MO 18, LUMO = MO 19
+MO   occ  energy_eV   main AO contributions (share of squared printed coefficients)
+1    2.0  -13140.302  Br s 100%
+2    2.0  -1701.488   Br s 100%
+3    2.0  -1533.247   Br pz 100%
+4    2.0  -1533.155   Br px 57%, Br py 43%
+5    2.0  -1533.155   Br py 57%, Br px 43%
+6    2.0  -237.087    Br s 100%
+7    2.0  -178.006    Br pz 100%
+8    2.0  -177.699    Br px 57%, Br py 43%
+9    2.0  -177.699    Br py 57%, Br px 43%
+10   2.0  -72.297     Br dzz 67%, Br dyy 17%, Br dxx 17%
+11   2.0  -72.198     Br dxz 55%, Br dyz 45%
+12   2.0  -72.198     Br dyz 55%, Br dxz 45%
+13   2.0  -71.955     Br dxy 100%
+14   2.0  -71.955     Br dyy 50%, Br dxx 50%
+15   2.0  -21.759     Br s 96%
+16   2.0  -12.214     Br pz 52%, H s 24%, Br s 24%
+17   2.0  -8.488      Br px 61%, Br py 39%
+18   2.0  -8.488      Br py 61%, Br px 39% HOMO
+19   0.0  -0.603      H s 56%, Br pz 23%, Br s 21% LUMO
+20   0.0  3.536       Br s 78%
+21   0.0  4.778       Br s 63%, Br pz 17%
+22   0.0  5.972       Br px 48%, Br py 46%
