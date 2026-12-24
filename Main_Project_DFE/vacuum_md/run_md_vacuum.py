@@ -30,7 +30,7 @@ def parse_args():
                    help="timestep (fs). 테스트(test_run)에서 NVE 에너지 drift가 dt 0.5 fs와 1.0 fs 모두 "
                         "1 meV/ps 미만이라 1.0 fs 사용 (C-H 진동 주기 약 11 fs의 1/10)")
     p.add_argument("--friction", type=float, default=0.01,
-                   help="Langevin 마찰 계수 (1/fs). 주의: 수업 코드의 friction=0.05는 ASE 시간 단위라 약 0.005 1/fs")
+                   help="Langevin 마찰 계수 (1/fs). 주의: friction=0.05를 ASE 시간 단위로 쓰면 약 0.005 1/fs")
     p.add_argument("--equil-ps", type=float, default=20.0, help="평형화 길이 (ps)")
     p.add_argument("--prod-ps", type=float, default=500.0, help="생산 길이 (ps)")
     p.add_argument("--save-fs", type=float, default=10.0, help="생산 구간 저장 간격 (fs)")

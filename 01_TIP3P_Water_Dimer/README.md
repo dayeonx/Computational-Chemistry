@@ -115,7 +115,7 @@ dE = (E_dimer - 2 * E_mono) / (units.kcal / units.mol)
 | 수소결합 각도 ∠O–H···O | 174.0° |
 | 두 분자 평면 사이 각도 | 90.0° |
 | 상호작용 에너지 ΔE | −6.54 kcal/mol |
-| 참고: 실험값 (강의자료) | ΔH = 1.9 kcal/mol |
+| 참고: 실험값 | ΔH = 1.9 kcal/mol |
 
 원자료: [`hbond_summary.txt`](results/hbond_summary.txt), [`BFGS.log`](results/BFGS.log)
 

@@ -105,7 +105,7 @@ nhb = len(hydrogen_bonds(cluster))
 
 <img src="images/runs_comparison.png" width="560">
 
-- 점선: 수업에서 제시된 참고값 (book, −2.03 eV)
+- 점선: 참고값 (book, −2.03 eV)
 
 ### ④ 가장 낮은 구조 (seed 4, −1.976 eV)
 
