@@ -1,0 +1,7 @@
+NVT 5-10 ps: T = 295.5 +- 10.9 K (ase gui T = 196.6 K), Epot = -0.4252 eV/molecule
+NPT molecular 10-20 ps: density = 0.9912 +- 0.0082 g/cm3, T = 299.8 K, P = 21 +- 642 bar, V = 6519.3 A3
+NPT atomic scaling: density 0.9982 -> 0.2000 g/cm3 in 5.0 ps, mean P = 7047 bar
+O-O RDF: first peak 2.775 A (g = 2.66), first minimum 3.625 A, coordination number 6.03
+O-H RDF (other molecules): H-bond peak 1.825 A (g = 1.24), second peak 3.225 A (g = 1.44)
+hydrogen bonds per molecule (H...O < 2.5 A, O-H...O > 130 deg): 3.48 +- 0.06
+diffusion coefficient (MSD of O, 5-20 ps): D = 3.18 x 10^-5 cm2/s

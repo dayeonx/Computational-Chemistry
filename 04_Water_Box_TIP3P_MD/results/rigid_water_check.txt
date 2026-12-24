@@ -1,0 +1,3 @@
+27 molecules, 100 steps: max |r_ASE - r_RigidWater| = 1.1e-10 A, max |p_ASE - p_RigidWater| = 1.3e-10
+27 molecules (rc 4.5 A): 463 ms/step (ASE) vs 12 ms/step (RigidWater)
+216 molecules (rc 7.0 A): 3649 ms/step (ASE) vs 50 ms/step (RigidWater), 73x faster
