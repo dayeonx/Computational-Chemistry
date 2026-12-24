@@ -1,0 +1,4 @@
+dt_fs  drift_meV_per_ps_per_molecule  std_meV_per_molecule  mean_T_K
+0.25   0.0119                         0.0709                290.3
+0.5    -0.0036                        0.0947                289.5
+1.0    0.0453                         0.2666                287.0

@@ -14,6 +14,7 @@
 | 02 | Ar2 NVE MD | Lennard-Jones 아르곤 이합체 NVE-MD + Velocity Verlet 직접 구현 | 내 VV = ASE VV (차이 3×10⁻¹³ Å), 에너지 오차 ∝ dt², 진동수 28.1 cm⁻¹ | [보기](02_Ar2_NVE_MD/README.md) |
 | 03 | Simulated Annealing Water Hexamer | Langevin MD로 800 → 10 K 담금질 + BFGS로 물 6개의 안정한 구조 탐색 | 5번 중 4번 book(수소결합 7), 최저 −1.976 eV (참고값 −2.03 eV), 컷오프에 따라 1등이 바뀜 | [보기](03_Simulated_Annealing_Water_Hexamer/README.md) |
 | 04 | Water Box TIP3P MD | 물 216개 상자로 NVT → NPT(분자 압력 직접 구현) → 생산 MD, RDF·확산 분석 | 밀도 0.991 g/cm³ (실험 0.997), O–O 첫 봉우리 2.78 Å, 원자째 늘린 압력은 밀도 0.2로 붕괴 | [보기](04_Water_Box_TIP3P_MD/README.md) |
+| 05 | Water Box MACE-OFF23 | 머신러닝 퍼텐셜 MACE-OFF23으로 물 64개 상자: dt 테스트 → NPT → 생산 MD, 04 TIP3P와 비교 | 밀도 1.114 g/cm³ (실험 0.997, TIP3P 0.991), O–H 0.974 Å·H–O–H 105.6°로 분자 모양이 움직임, 유연한 O–H 때문에 dt 0.5 fs 필요 | [보기](05_Water_Box_MACE-OFF23/README.md) |
 | 06 | NWChem MO Diagram | B3LYP로 H₂, HF, HCl, HBr, CH₄의 MO 에너지·AO 기여·궤도 모양 계산 | 결합 길이 실험과 0.2~0.7% 차이(cc-pVTZ), HF의 HOMO는 F 2p 비공유쌍, HOMO −11.1 → −9.2 → −8.5 eV (HF → HCl → HBr) | [보기](06_NWChem_MO_Diagram/README.md) |
 | 07 | Vibrational Analysis | B3LYP/cc-pVTZ 수치 미분 헤시안으로 HCl, H₂O, CH₄ 진동수 + 이상 기체 열역학 | 조화 진동수 실험보다 2~4% 높음(×0.965면 ±2%), H(298) − H(0)·S는 실험과 0.5% 안 | [보기](07_Vibrational_Analysis/README.md) |
 | 08 | Reaction Energy DFT | B3LYP로 메테인 염소화·에텐 수소화의 ΔH(298 K): 전자 에너지 + ZPE + 열 보정, 기저 DZ → QZ 수렴 | TZ에서 수렴, 실험과 1.0~1.5 kcal/mol 차이, 수소화는 ΔZPE +8.4 kcal/mol | [보기](08_Reaction_Energy_DFT/README.md) |
@@ -48,6 +49,7 @@ computational-chemistry/
 ├─ 02_Ar2_NVE_MD/   (같은 구성)
 ├─ 03_Simulated_Annealing_Water_Hexamer/   (같은 구성)
 ├─ 04_Water_Box_TIP3P_MD/   (같은 구성)
+├─ 05_Water_Box_MACE-OFF23/   (같은 구성)
 ├─ 06_NWChem_MO_Diagram/   (같은 구성)
 ├─ 07_Vibrational_Analysis/   (같은 구성)
 ├─ 08_Reaction_Energy_DFT/   (같은 구성)

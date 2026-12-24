@@ -1,0 +1,8 @@
+NVT 2.5-5 ps: T = 294.5 +- 16.5 K, Epot = -2081.5314 eV/molecule
+NPT 5-10 ps: density = 1.1138 +- 0.0099 g/cm3 (TIP3P 0.9912, experiment 0.997), T = 299.4 K, P = 105 +- 2655 bar
+MACE O-O RDF: peak 2.775 A (g = 2.70), first minimum 3.775 A, coordination (r < 3.5 A) 6.34; O-H H-bond peak 1.825 A (g = 1.24)
+TIP3P O-O RDF: peak 2.775 A (g = 2.66), first minimum 3.625 A, coordination (r < 3.5 A) 5.30; O-H H-bond peak 1.825 A (g = 1.24)
+MACE hydrogen bonds per molecule: 3.65 +- 0.11
+MACE O-H length 0.9743 +- 0.0249 A (TIP3P fixed 0.9572), H-O-H angle 105.59 +- 4.94 deg (TIP3P fixed 104.52)
+MACE diffusion coefficient (MSD of O, 1-5 ps): D = 1.37 x 10^-5 cm2/s
+MACE vibrational spectrum peaks: bend 1687 cm-1, stretch 3651 cm-1
