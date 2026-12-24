@@ -1,0 +1,3 @@
+angle fixed at 102.54 deg, r_eq = 0.9690 A, E_eq = -2079.544405 eV
+wide: 15 x 15 grid, 0 failed points, lowest E - E_eq = 0.04457 eV at r = 1.0000 A
+fine: 7 x 7 grid, 0 failed points, lowest E - E_eq = 0.00000 eV at r = 0.9690 A

@@ -1,0 +1,4 @@
+basis     De_eV   D0_eV   D0_exp_eV  error_eV
+cc-pVDZ   5.093   4.744   5.101      -0.358
+cc-pVTZ   5.276   4.927   5.101      -0.175
+cc-pVQZ   5.306   4.957   5.101      -0.144

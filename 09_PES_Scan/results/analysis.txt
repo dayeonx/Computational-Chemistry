@@ -1,0 +1,8 @@
+fit around the minimum (49 points, quartic, rms 0.0055 meV): f11 = 50.366 eV/A^2 (8.070 mdyn/A), f12 = -0.596 eV/A^2
+stretch       GF_from_scan_cm-1  full_Hessian_cm-1  experiment_cm-1
+symmetric     3753.5             3748.1             3657
+asymmetric    3847.4             3847.7             3756
+bend (not in the scan)           1658.0             1595
+same fit without the quartic terms: symmetric 3780.3, asymmetric 3874.3 cm-1
+H-OH dissociation: De = 5.093 eV, D0 = De - ZPE(H2O) + ZPE(OH) = 4.744 eV, experiment D0 = 5.101 eV (-0.358 eV)
+closed-shell scan at r1 = 3.5 A: E - E_eq = 7.533 eV (+2.440 eV above OH + H)
